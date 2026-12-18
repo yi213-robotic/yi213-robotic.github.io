@@ -30,6 +30,8 @@ I have also been a contributor to the [Open Motion Planning Library (OMPL)](http
 
 Recent Posts
 ======
+The journal version of our BLIT* paper, introducing BRIT*, is now available on [arXiv](https://arxiv.org/abs/2612.18940). The accompanying video is available [here](https://youtu.be/Get9rnM1YSk?si=Qq-9lHeRWNP1UW2K).
+
 Tighter Bidirectional Heuristic Search and Lazy Optimal Sampling-Based Motion Planning. [Ph.D. Dissertation](https://scholars.unh.edu/cgi/viewcontent.cgi?article=4007&context=dissertation), May 2026, UNH.
 
 Bidirectional Tight Informed Trees (BTIT*), Proceedings of ICCA 2026, 16-20 June, Almaty, Kazkhstan. [Invited paper](https://ieeexplore.ieee.org/abstract/document/11618013)
